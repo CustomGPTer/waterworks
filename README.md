@@ -12,13 +12,36 @@
 
 WaterWorks lets you sketch a whole wastewater treatment works: up to four treatment trains built from 124 systems, a network diagram and isometric equipment views, flow, quality and load arithmetic, design review checklists, a 218-term glossary and 22 fictional example works. It is for learning and early concepts, works offline and asks for no permissions at all.
 
-- 124 treatment systems in the catalogue, 218 glossary entries and 22 fictional example works to start from
-- Lay out up to four parallel treatment trains, with active, standby and concept-only lanes
-- Pan-and-zoom network diagram, 2D and isometric equipment views and a whole-works overview
-- Flow and quality inputs, mass loads, population equivalent arithmetic, and cost, energy and footprint sums from your own assumptions
-- Checklists, comparison and coverage review, process references and warning badges
-- PDF reports, CSV results, PNG schematics, JSON project files and full backups
-- No permissions at all: no internet, no adverts, no tracking
+### The designer
+
+- **Up to four trains:** Parallel water-line trains, each with its own name, flow share and state: active, standby or concept only.
+- **124 treatment systems:** From inlet works and screening to secondary treatment, tertiary polishing and sludge, each with its own reference notes.
+- **Network diagram:** A pan-and-zoom diagram of how the systems connect, with typed links and warning badges.
+- **Equipment views:** 2D and isometric views of the equipment, a whole-works overview and an accessible list of every asset.
+- **Undo and duplicate:** Reversible edits, duplicate trains and projects, and wide-screen editing on tablets.
+
+### Flows and results
+
+- **Flow and quality inputs:** Enter flows in your own units, influent quality for six measures, and seasonal or comparison input sets.
+- **Loads and balances:** Mass loads in kg/day, a flow-weighted quality balance, population equivalent arithmetic and a solids balance.
+- **Cost, energy and footprint:** Totals built only from the figures you supply, with coverage shown and unknowns kept apart from genuine zeros.
+- **Sensitivity envelope:** See how the results move when your assumptions shift.
+- **Warnings, not guesses:** Missing or conflicting inputs stop a result rather than inventing one.
+
+### Review and reference
+
+- **Design review:** Per-system checklists, comparison of saved designs and a coverage review.
+- **Glossary:** 218 water industry terms and abbreviations, searchable.
+- **Process references:** Searchable notes on each treatment process, plus links to the UK regulators and guidance.
+- **Flow and load calculator:** Convert flows between units and work out mass loads and illustrative population equivalent.
+- **22 example works:** Fictional designs to explore and learn from, clearly labelled as invented.
+
+### Your projects
+
+- **Saved on your phone:** Each project is kept on its own, with a recovery centre if anything goes wrong.
+- **Reports and exports:** PDF reports, CSV results, PNG schematics and JSON project files.
+- **Backup and import:** Back up every project to one file and import projects or backups as copies.
+- **Light and dark:** A light theme, and a reduced-motion setting for the animations.
 
 ## Download the WaterWorks APK
 
